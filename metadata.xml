@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Random Destination</name>
+    <directory>randomdestination</directory>
+    <id>3821352494</id>
+    <description>[中文] 每局开局随机抽取一个最终 boss（超级撒旦 / 见证者 / 祸兽 / 羔羊 / 小蓝人 五选一），另有独立的 50% 百变怪判定。按 Enter 或手柄 A 键老虎机式滚动揭晓，长按 TAB 随时查看本局目标，R 重开重新抽取。
+
+· 见证者线：所有支线入口门免费自动解锁
+· 超级撒旦线：进入宝箱层 / 暗室时自动发放两个钥匙碎片，金门必定可开（需先解锁成就「天使们在等待」）
+
+[EN] Rolls a random final boss each run (Mega Satan / Mother / Beast / Lamb / Blue Baby), plus an independent 50% Delirium roll. Slot-machine reveal, hold TAB to check your goal anytime, R restart rerolls.
+
+· Mother route: all alt-path entry doors unlock for free
+· Mega Satan route: both Key Pieces granted on entering the Chest / Dark Room, the Golden Gate is always openable (requires the &quot;The Angels Await&quot; achievement)</description>
+    <version>1.19</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+</metadata>
